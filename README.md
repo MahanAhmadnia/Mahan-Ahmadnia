@@ -60,6 +60,6 @@ More projects will be added here soon!
 
 ## 📫 Connect With Me
 
-- GitHub: [My GitHub Profile](https://github.com/YOUR_USERNAME)
+- GitHub: [My GitHub Profile](https://github.com/MahanAhmadnia)
 - LinkedIn: [My LinkedIn Profile](YOUR_LINKEDIN_URL)
 - Email: mahan.ahmadniya.sky@gmail.com
