@@ -15,8 +15,6 @@ I build responsive, accessible, and user-friendly web interfaces.
 - I'm interested in UI/UX design, clean code, and creating great user experiences.
 - My long-term goal is to become a Full-Stack Developer by learning Back-End Development.
 
----
-
 ## 🛠️ Skills & Technologies
 
 ### Languages & Web Technologies
